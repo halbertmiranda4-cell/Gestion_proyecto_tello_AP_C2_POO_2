@@ -248,3 +248,26 @@ Se usa versionado semántico **Mayor.Menor.Parche** (Mayor: cambios que rompen l
 - Diagrama de clases del dominio (editable en draw.io): `Diagrama_Clases_Trello_v5.drawio.png`
 - Diagrama de clases de las capas: `Diagrama_Clases_Trello_v5_capas.png`
 - Archivo draw.io con las dos páginas: `Diagrama_Clases_Trello_v5.drawio` 
+
+# Proyecto: API JSONPlaceholder
+
+Aplicación de consola en Python que consume [JSONPlaceholder](https://jsonplaceholder.typicode.com)
+con operaciones CRUD (GET, GET por ID, POST, PUT, DELETE) para los grupos
+`posts`, `comments`, `albums`, `photos`, `todos` y `users`.
+
+## Ejecutar
+
+```bash
+python -m pip install -r requirements.txt
+python main.py
+```
+
+## Estructura
+
+- `auxiliares/`: URLs, menús, mensajes, validaciones y manejo de respuestas HTTP (2xx).
+- `negocio/`: solicitudes HTTP con `requests` (un módulo por grupo).
+- `presentacion/`: menús, entrada de datos y visualización (un módulo por grupo).
+- `main.py`: inicio de la aplicación.
+
+JSONPlaceholder es una API de demostración: POST, PUT y DELETE devuelven respuestas
+de ejemplo, pero los cambios no se guardan.

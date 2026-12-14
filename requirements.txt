@@ -4,3 +4,4 @@ peewee==4.5.1
 prettytable==3.18.0
 PyMySQL==1.2.3
 python-decouple==3.8 
+requests
